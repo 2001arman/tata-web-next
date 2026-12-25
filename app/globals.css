@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+
+/* Phones and tablets with little height, where the home hero tightens up to fit the first screen. */
+@custom-variant short (@media (max-height: 800px) and (max-width: 1023.98px));
+
+/* Phones held sideways, where the home hero sits side by side because stacking leaves no room for the photo. */
+@custom-variant wide-short (@media (orientation: landscape) and (max-height: 500px) and (min-width: 640px) and (max-width: 1023.98px));
+
+/* Small laptops, where the home hero tightens up so the skills band still ends at the bottom of the screen. */
+@custom-variant lg-short (@media (max-height: 700px) and (min-width: 1024px));
+
+/* Design tokens extracted from Figma: "pOrtfOliO foR a BetTer TatA" (348:1002) */
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+    --font-display: 'Bricolage Grotesque', 'Poppins', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Lora', ui-serif, Georgia, serif;
+
+    --color-primary: #013f8e;
+    --color-primary-dark: #004c7f;
+    --color-azure: #4274b0;
+    --color-azure-soft: #6e97c7;
+    --color-frost-300: #a4c3e3;
+    --color-frost-200: #cbe7ff;
+    --color-frost-100: #dbefff;
+    --color-frost-50: #f1f9ff;
+    --color-ink: #333333;
+    --color-ink-muted: #404040;
+    --color-surface: #efefef;
+
+    /* Project card badges, one colour pair per group (Figma frame 485:2214) */
+    --color-tag-platform: #0088ff;
+    --color-tag-platform-bg: #deecff;
+    --color-tag-type: #7337bb;
+    --color-tag-type-bg: #efe2fe;
+    --color-tag-status: #008927;
+    --color-tag-status-bg: #d9f3e1;
+    --color-tag-domain: #ec8a00;
+    --color-tag-domain-bg: #ffebce;
+
+    /* Dribbble banner on project pages */
+    --color-dribbble: #ec5c8e;
+    --color-dribbble-light: #ffabe7;
+    --color-dribbble-pale: #f9f1fd;
+
+    /* Skill-pill icon blues */
+    --color-bright-200: #a9dcff;
+    --color-bright-300: #72c4fc;
+    --color-bright-500: #0785db;
+    --color-bright-600: #0370b9;
+
+    /* Skills band: shifts the track by one of its twenty copies. Change the duration to adjust the speed. */
+    --animate-marquee: marquee 30s linear infinite;
+
+    @keyframes marquee {
+        to {
+            transform: translateX(-5%);
+        }
+    }
+}
+
+/* Frame fill #DBEFFF with a white-to-frost gradient over the top 1538px (23.8% of 6450px) */
+@utility page-gradient {
+    background-color: var(--color-frost-100);
+    background-image: linear-gradient(180deg, #ffffff 0, var(--color-frost-100) 1538px);
+    background-repeat: no-repeat;
+}
+
+/* Horizontal scroll without a visible scrollbar, for the skills band when motion is reduced */
+@utility no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+/*
+ * Scroll reveal: [data-reveal] elements start hidden, and the script in components/Effects.jsx adds
+ * .is-revealed as they enter the viewport and removes it once they are well outside it, so it replays.
+ * Only `transform` moves them because Tailwind's translate-* and rotate-* utilities use their own
+ * properties, so the positioned skill pills keep their placement.
+ * The hidden state needs screen media, scripting and allowed motion, so nothing stays invisible otherwise.
+ * Don't put data-reveal on an element with a `transition` utility: one would override the other.
+ * The stagger delay applies only to the reveal, so .project-card hover still responds at once.
+ */
+@layer components {
+    [data-reveal] {
+        transition:
+            opacity 700ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+            transform 700ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+            translate 300ms ease-out,
+            box-shadow 300ms ease-out;
+    }
+
+    /* The whole project card lifts on hover or keyboard focus, not only its arrow. */
+    @media (hover: hover) {
+        .project-card:hover {
+            translate: 0 -6px;
+            box-shadow: 0 18px 40px rgb(1 63 142 / 0.22);
+        }
+    }
+
+    .project-card:has(a:focus-visible) {
+        translate: 0 -6px;
+        box-shadow: 0 18px 40px rgb(1 63 142 / 0.22);
+    }
+
+    /* data-reveal="words": the words of a sentence fade in one after another. */
+    .reveal-word {
+        display: inline-block;
+        transition:
+            opacity 600ms ease-out,
+            transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    [data-reveal='words'].is-revealed .reveal-word {
+        transition-delay: calc(var(--word) * 90ms);
+    }
+
+    @media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+        [data-reveal]:not(.is-revealed) {
+            opacity: 0;
+            transform: translateY(24px);
+        }
+
+        /* data-reveal="left" / "right": slide in from that side. The parent must clip overflow-x. */
+        [data-reveal='left']:not(.is-revealed) {
+            transform: translateX(-80px);
+        }
+
+        [data-reveal='right']:not(.is-revealed) {
+            transform: translateX(80px);
+        }
+
+        [data-reveal='words']:not(.is-revealed) {
+            opacity: 1;
+            transform: none;
+        }
+
+        [data-reveal='words']:not(.is-revealed) .reveal-word {
+            opacity: 0;
+            transform: translateY(12px);
+        }
+    }
+}

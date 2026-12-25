@@ -1,0 +1,1638 @@
+{
+    "email": "mailto:tataazkia123@gmail.com",
+    "resume": "https://drive.google.com/file/d/1collp3ZoJiQavsHZy5sOs02avbO31qr2/view?usp=sharing",
+    "linkedin": "https://www.linkedin.com/in/tata-azkia-azzahra/",
+    "dribbble": "https://dribbble.com/tataazkiaazzahra",
+    "badges": {
+        "Mobile App": "bg-tag-platform-bg text-tag-platform",
+        "Desktop App": "bg-tag-platform-bg text-tag-platform",
+        "Website": "bg-tag-platform-bg text-tag-platform",
+        "Redesign": "bg-tag-type-bg text-tag-type",
+        "Design Exploration": "bg-tag-type-bg text-tag-type",
+        "Case Study": "bg-tag-type-bg text-tag-type",
+        "Live": "bg-tag-status-bg text-tag-status",
+        "Education": "bg-tag-domain-bg text-tag-domain",
+        "Health & Fitness": "bg-tag-domain-bg text-tag-domain",
+        "IoT": "bg-tag-domain-bg text-tag-domain",
+        "Productivity": "bg-tag-domain-bg text-tag-domain"
+    },
+    "projects": {
+        "notery": {
+            "title": "Notery",
+            "dribbble": "https://dribbble.com/shots/26879391-Notery-A-Shared-Notes-App-for-Couples",
+            "desc": "A shared app for couples to manage notes and events.",
+            "badges": [
+                "Mobile App",
+                "Live",
+                "Productivity"
+            ],
+            "image": "assets/work/notery.webp",
+            "card": "bg-white",
+            "text": "text-black",
+            "circle": "bg-frost-100",
+            "intro": "A shared mobile app designed for couples to organize their daily lives and preserve meaningful moments together through shared notes, events, reminders, and personalized notifications that help them stay connected and never miss important dates.",
+            "role": "Co-initiator, Product Ideation & UI/UX Designer",
+            "type": "Personal Product / Mobile Application",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Notery began with a personal, everyday problem between the two co-creators: important moments, plans, and dates were sometimes forgotten. The idea was to turn that recurring friction into a shared digital space for keeping track of things that matter."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Couples needed a simple shared place to record notes, remember plans, and keep important dates visible, rather than relying on memory or scattered conversations."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Developed the product concept and overall user flow, then designed the application interface from start to finish. The product brings together shared notes, events, folders, reminders, pairing through a code or QR, image attachments, and custom “Taps” notifications. Visual exploration drew on familiar note-taking applications, while event and calendar integration came from the product idea."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Notery became a released mobile application. Before launch, it was tested and refined through user feedback. Feedback led to small improvements rather than major flow changes, including font-size flexibility, handling past event history, the notes presentation, and writing-related features. The work also established the product's [[Design System|design system]] and [[Visual Elements|visual elements]], including its visual branding."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Product Ideation",
+                    "text": "Product ideation based on a personal problem and shared-use scenario."
+                },
+                {
+                    "no": "02",
+                    "title": "Product Flow",
+                    "text": "Define the overall product flow and feature structure."
+                },
+                {
+                    "no": "03",
+                    "title": "Interface & Design System",
+                    "text": "Design the interface end to end and create the design system."
+                },
+                {
+                    "no": "04",
+                    "title": "Testing & Refinement",
+                    "text": "Conduct pre-launch testing and refine details based on user feedback."
+                },
+                {
+                    "no": "05",
+                    "title": "Store & Promotional Assets",
+                    "text": "Create Google Play Store assets and promotional visual branding."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/notery/slide-01.webp",
+                    "width": 1802,
+                    "height": 1214,
+                    "x": 7.685,
+                    "y": 9.946,
+                    "w": 83.426
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/notery/slide-02.webp",
+                    "width": 1802,
+                    "height": 1214,
+                    "x": 7.685,
+                    "y": 9.946,
+                    "w": 83.426
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/notery/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/notery/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/notery/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/notery/design-2.webp",
+                    "width": 1420,
+                    "height": 680,
+                    "grow": 710
+                }
+            ]
+        },
+        "telemetry-dashboard": {
+            "title": "Telemetry Dashboard",
+            "desc": "A dashboard for clear, real-time IoT sensor monitoring.",
+            "badges": [
+                "Website",
+                "Redesign",
+                "Live"
+            ],
+            "image": "assets/work/telemetry-dashboard.webp",
+            "card": "bg-frost-50",
+            "text": "text-black",
+            "circle": "bg-frost-300",
+            "intro": "A redesign of Mini STESY Web, a telemetry monitoring dashboard that presents sensor information through a predefined, template-based layout.",
+            "role": "UI/UX Designer",
+            "type": "Existing Product Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Mini STESY Web is a telemetry monitoring dashboard that presents sensor information through a predefined, template-based layout. The redesign focused on improving the visual experience of an existing product rather than changing its core user flow."
+                },
+                {
+                    "title": "Problem",
+                    "text": "The previous web interface looked outdated and offered limited visual presentation of sensor information. It also needed a clearer template for displaying different sensor types. No dedicated sensor icons or illustrations were available."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the dashboard around simple cards that make sensor readings easier to scan. Sensor parameter cards present measurements according to sensor type, such as rainfall. Logger parameters communicate the logger’s power/resource condition and its role in keeping the sensor active and transmitting telemetry data to the cloud. Connection status is also displayed. Users can select a parameter to open its historical graph on a separate page."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "The redesign introduced a cleaner, more modern interface and a clearer way to read large amounts of numerical sensor data. It also established a new visual foundation for the product, including a dedicated [[Design System|design system]], [[Custom Icons|more than 70 custom icons]], and [[Visual Elements|sensor illustrations and other visual elements]]."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Interface Evaluation",
+                    "text": "Evaluate the existing interface and identify visual and information-presentation issues."
+                },
+                {
+                    "no": "02",
+                    "title": "Card Exploration",
+                    "text": "Explore a clearer card-based approach for sensor and logger information."
+                },
+                {
+                    "no": "03",
+                    "title": "Dashboard Redesign",
+                    "text": "Redesign the web dashboard and parameter-detail visualization."
+                },
+                {
+                    "no": "04",
+                    "title": "Design System & Assets",
+                    "text": "Develop the design system and custom visual assets."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/telemetry-dashboard/slide-01.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/telemetry-dashboard/slide-02.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/telemetry-dashboard/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Custom Icons",
+                    "image": "assets/projects/telemetry-dashboard/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-dashboard/slide-05.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-dashboard/slide-06.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-dashboard/slide-07.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/telemetry-dashboard/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/telemetry-dashboard/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/telemetry-dashboard/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "omnichannel-inbox": {
+            "title": "Omnichannel Inbox",
+            "desc": "A shared inbox for managing customer conversations.",
+            "badges": [
+                "Desktop App",
+                "Design Exploration"
+            ],
+            "image": "assets/work/omnichannel-inbox.webp",
+            "card": "bg-azure",
+            "text": "text-white",
+            "circle": "bg-azure-soft",
+            "intro": "A shared customer support workspace concept that brings conversations from WhatsApp, Instagram DM, Email, and Live Chat into one place, created as a recruitment design challenge and personal design exploration.",
+            "role": "UI/UX Designer",
+            "type": "Design Exploration",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Omnichannel Inbox was created as a recruitment design challenge and personal design exploration. The concept brings customer conversations from multiple communication channels into one shared workspace."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Managing conversations across WhatsApp, Instagram DM, Email, and Live Chat can create fragmented workflows. Teams may encounter duplicate replies, unclear ownership of conversations, and missed follow-ups."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Analyzed the brief, identified key workflow problems, and developed the user flow for a shared inbox. The interface organizes conversations into Unassigned, My Assigned, and Assigned to Another Agent views. It also explores conversation assignment and reassignment, reply locking to prevent overlapping responses, internal notes, and activity history."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Produced a high-fidelity web interface and interactive prototype demonstrating a structured approach to multi-channel conversation management. The project did not proceed to presentation, implementation, or reviewer feedback. The work includes a custom [[Design System|design system]] and the [[Icons|icons]] used across the interface."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Brief Analysis",
+                    "text": "Analyze the design brief and identify core support-workflow problems."
+                },
+                {
+                    "no": "02",
+                    "title": "User Flow",
+                    "text": "Define the information structure and user flow."
+                },
+                {
+                    "no": "03",
+                    "title": "Wireframes",
+                    "text": "Create wireframes for the shared inbox experience."
+                },
+                {
+                    "no": "04",
+                    "title": "High-Fidelity UI",
+                    "text": "Develop the high-fidelity interface and custom design system."
+                },
+                {
+                    "no": "05",
+                    "title": "Prototype",
+                    "text": "Build an interactive prototype."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/omnichannel-inbox/slide-01.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/omnichannel-inbox/slide-02.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/omnichannel-inbox/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Icons",
+                    "image": "assets/projects/omnichannel-inbox/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/omnichannel-inbox/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/omnichannel-inbox/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/omnichannel-inbox/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "terralith": {
+            "title": "Terralith",
+            "dribbble": "https://dribbble.com/shots/26875128-Terralith-Learning-App-for-Lithosphere-Disaster-Awareness",
+            "desc": "A geography learning app focused on disaster risk awareness.",
+            "badges": [
+                "Mobile App",
+                "Live",
+                "Education"
+            ],
+            "image": "assets/work/terralith.webp",
+            "card": "bg-azure-soft",
+            "text": "text-white",
+            "circle": "bg-frost-300",
+            "intro": "A self-learning Android application for Grade 10 Geography, focused on lithosphere dynamics, their impact on life, and disaster risk awareness.",
+            "role": "Product Ideation & UI/UX Designer",
+            "type": "Academic Research / Educational Application",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Terralith was developed in response to learning challenges identified through discussions with teachers at school. It was designed as a self-learning resource for Grade 10 Geography, focusing on lithosphere dynamics and their impact on life."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Students needed an accessible and engaging supplementary resource to understand lithosphere processes and their impacts, including geological hazards and disaster risk. The project sought to support independent learning beyond classroom instruction."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Conducted a needs analysis that included interviews with teachers and consideration of student learning needs. Designed the application from user flows and wireframes through the complete interface. The learning experience includes structured material, nine learning videos, quizzes at the end of each subtopic, a final evaluation, ranking, and profile features. Learning materials, quiz questions, the design system, and visual assets were developed by the designer. Implementation was completed with some assistance from a developer."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "The application was tested with 72 Grade 10 students at SMAN 1 Sanden. Average disaster risk awareness scores increased from pretest to posttest in both participating classes: Class XB from 56.81 to 61.58, and Class XC from 57.75 to 64.81. Paired-sample analysis indicated a statistically significant pretest–posttest difference (p < 0.001). These findings describe the educational intervention as a whole and should not be attributed to interface design alone. The product was built on a defined [[User Flow|user flow]] and a [[Design System|design system]] created from scratch."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Problem Discovery",
+                    "text": "Identify the learning problem through school context and teacher discussions."
+                },
+                {
+                    "no": "02",
+                    "title": "Needs Analysis",
+                    "text": "Conduct needs analysis, including teacher interviews and consideration of student needs."
+                },
+                {
+                    "no": "03",
+                    "title": "Structure & Wireframes",
+                    "text": "Develop the product structure, user flow, and wireframes."
+                },
+                {
+                    "no": "04",
+                    "title": "Interface & Visual Design",
+                    "text": "Design the interface, design system, and visual learning assets."
+                },
+                {
+                    "no": "05",
+                    "title": "Learning Content",
+                    "text": "Develop learning materials and quiz questions."
+                },
+                {
+                    "no": "06",
+                    "title": "Implementation & Evaluation",
+                    "text": "Support implementation with a developer and evaluate the application in the school research setting."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/terralith/slide-01.webp",
+                    "width": 1808,
+                    "height": 1214,
+                    "x": 7.407,
+                    "y": 9.946,
+                    "w": 83.704
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/terralith/slide-02.webp",
+                    "width": 1806,
+                    "height": 1214,
+                    "x": 7.5,
+                    "y": 9.946,
+                    "w": 83.611
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/terralith/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "User Flow",
+                    "image": "assets/projects/terralith/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/terralith/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/terralith/design-2.webp",
+                    "width": 1320,
+                    "height": 680,
+                    "grow": 660
+                }
+            ]
+        },
+        "geosafe-ar": {
+            "title": "GeoSafe AR",
+            "dribbble": "https://dribbble.com/shots/26878729-GeoSafe-AR-Learning-Geological-Risks-Through-Augmented-Reality",
+            "desc": "An AR learning concept for exploring geological hazards.",
+            "badges": [
+                "Mobile App",
+                "Case Study"
+            ],
+            "image": "assets/work/geosafe-ar.webp",
+            "card": "bg-azure",
+            "text": "text-white",
+            "circle": "bg-azure-soft",
+            "intro": "An augmented reality learning concept for exploring earthquakes, tsunamis, and volcanic eruptions, developed as a personal design exploration for a recruitment process.",
+            "role": "Product Ideation & UI/UX Designer",
+            "type": "Personal Exploration",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "GeoSafe AR was developed as a personal design exploration for a recruitment process. The concept explores how augmented reality can make geological hazard education more engaging."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Learning about geological hazards through conventional text and static visuals can make it difficult for users to imagine the phenomena and understand their impacts. The concept aims to make exploration more interactive while keeping learning content accessible."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Independently conducted user analysis and developed the product concept, user flows, wireframes, interface, and visual assets. The experience focuses on earthquakes, tsunamis, and volcanic eruptions. Users can explore 3D disaster representations, read supporting information and fun facts, and test their understanding through quizzes connected to the AR learning experience."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Delivered a complete UI design and prototype. The recruiter provided positive feedback, particularly on the visual interface and the creative combination of 3D AR exploration, educational information, fun facts, and quizzes. The concept was not implemented as a working application. The work also covers the [[User Flow|user flow]], [[Low-Fi Design|low-fidelity wireframes]], [[Design System|design system]], and [[Visual Elements|visual elements]] for the three geological hazards."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "User Analysis",
+                    "text": "Conduct user analysis and explore the learning opportunity."
+                },
+                {
+                    "no": "02",
+                    "title": "Concept Definition",
+                    "text": "Define the AR learning concept and feature structure."
+                },
+                {
+                    "no": "03",
+                    "title": "User Flow & Wireframes",
+                    "text": "Develop user flows and wireframes."
+                },
+                {
+                    "no": "04",
+                    "title": "Interface Design",
+                    "text": "Design the interface and supporting visual assets."
+                },
+                {
+                    "no": "05",
+                    "title": "Prototype",
+                    "text": "Create a prototype to communicate the intended experience."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/geosafe-ar/slide-01.webp",
+                    "width": 1790,
+                    "height": 1196,
+                    "x": 8.241,
+                    "y": 9.946,
+                    "w": 82.87
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/geosafe-ar/slide-02.webp",
+                    "width": 1790,
+                    "height": 1196,
+                    "x": 8.241,
+                    "y": 9.946,
+                    "w": 82.87
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/geosafe-ar/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/geosafe-ar/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "User Flow",
+                    "image": "assets/projects/geosafe-ar/slide-05.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Low-Fi Design",
+                    "image": "assets/projects/geosafe-ar/slide-06.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/geosafe-ar/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/geosafe-ar/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/geosafe-ar/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "telemetry-app": {
+            "title": "Telemetry App",
+            "desc": "A mobile app for monitoring sensor data and device status in real time.",
+            "badges": [
+                "Mobile App",
+                "Redesign",
+                "Live"
+            ],
+            "image": "assets/work/telemetry-app.webp",
+            "card": "bg-frost-50",
+            "text": "text-black",
+            "circle": "bg-frost-100",
+            "intro": "A redesign of the Mini STESY mobile application, focused on quick access to sensor parameters, logger information, connection status, and historical graphs on a smaller screen.",
+            "role": "UI/UX Designer",
+            "type": "Existing Product Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "The Mini STESY mobile application extends access to telemetry information to a mobile device. It followed the Mini STESY Web redesign and carried the same product visual direction into a mobile experience."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Users needed a convenient way to check sensor readings and device conditions away from the web dashboard. Simply shrinking the web layout would not provide an effective mobile experience, especially for information-dense monitoring screens."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Designed a mobile interface that retains core monitoring capabilities while simplifying the information hierarchy and presentation for a smaller screen. The experience focuses on quick access to sensor parameters, logger information, connection status, and historical graphs. Complex web-oriented functions, such as user management and sensor configuration, are not included in the mobile app."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "The redesign provides a focused mobile monitoring experience, with key telemetry information presented in a simpler layout suited to on-the-go access. It uses the [[Design System|design system]] established during the web redesign, together with [[Custom Icons|custom icons]] and supporting [[Visual Elements|visual elements]]."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Visual Direction",
+                    "text": "Adapt the established Mini STESY visual direction for mobile use."
+                },
+                {
+                    "no": "02",
+                    "title": "Information Priorities",
+                    "text": "Prioritize essential monitoring information for smaller screens."
+                },
+                {
+                    "no": "03",
+                    "title": "Mobile Redesign",
+                    "text": "Redesign mobile cards and information hierarchy."
+                },
+                {
+                    "no": "04",
+                    "title": "Visual Components",
+                    "text": "Apply supporting visual components and assets."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/telemetry-app/slide-01.webp",
+                    "width": 1503,
+                    "height": 989,
+                    "x": 15.185,
+                    "y": 16.144,
+                    "w": 69.583
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/telemetry-app/slide-02.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Custom Icons",
+                    "image": "assets/projects/telemetry-app/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-app/slide-04.webp",
+                    "width": 1680,
+                    "height": 1072,
+                    "x": 11.111,
+                    "y": 16.076,
+                    "w": 77.778
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-app/slide-05.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/telemetry-app/slide-06.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/telemetry-app/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/telemetry-app/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/telemetry-app/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "iot-dam-monitoring": {
+            "title": "iOT Dam Monitoring",
+            "desc": "A dashboard for clear, real-time IoT sensor monitoring.",
+            "badges": [
+                "Website",
+                "Redesign"
+            ],
+            "image": "assets/work/iot-dam-monitoring.webp",
+            "card": "bg-white",
+            "text": "text-black",
+            "circle": "bg-frost-100",
+            "intro": "A redesign of AWGC Web, a platform for remotely operating water gates used in water infrastructure such as dams.",
+            "role": "UI/UX Designer",
+            "type": "Major Product Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "AWGC (Automatic Water Gate Controller) is a system for remotely operating water gates used in water infrastructure such as dams. The redesign covered the existing web platform and focused on improving how operators access gate controls and operational information."
+                },
+                {
+                    "title": "Problem",
+                    "text": "The previous interface looked outdated and presented much of the operational information as numerical values. This made it harder to scan important conditions quickly from the dashboard. The product needed a more visual and accessible way to communicate gate operation and status."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the web interface with a stronger focus on dashboard clarity and visual information presentation. The updated experience supports remote gate control, opening-level adjustment from 0–100%, Auto and Manual modes, and monitoring of gate position and motor status. The dashboard was reorganized to help users see important information more quickly in one place. The web platform also accommodates more complex functions, such as user management and sensor settings."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Completed a comprehensive web interface redesign with a new visual system and clearer operational dashboard presentation. The design is awaiting implementation and has not yet been deployed to end users. The work includes a new [[Design System|design system]], [[Icons|custom icons]], and [[Visual Elements|visual elements]] such as water-gate visualizations."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Product Review",
+                    "text": "Review the existing product interface and internal requirements."
+                },
+                {
+                    "no": "02",
+                    "title": "Visual Exploration",
+                    "text": "Explore a more visual way to present gate status and operating information."
+                },
+                {
+                    "no": "03",
+                    "title": "Dashboard Redesign",
+                    "text": "Redesign the dashboard and supporting web pages."
+                },
+                {
+                    "no": "04",
+                    "title": "Design System & Assets",
+                    "text": "Develop the design system, icons, and supporting visual assets."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/iot-dam-monitoring/slide-01.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/iot-dam-monitoring/slide-02.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/iot-dam-monitoring/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Icons",
+                    "image": "assets/projects/iot-dam-monitoring/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/iot-dam-monitoring/slide-05.webp",
+                    "width": 1680,
+                    "height": 1072,
+                    "x": 11.111,
+                    "y": 16.076,
+                    "w": 77.778
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/iot-dam-monitoring/slide-06.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/iot-dam-monitoring/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/iot-dam-monitoring/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/iot-dam-monitoring/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "jsdt-apps": {
+            "title": "JSDT Apps",
+            "dribbble": "https://dribbble.com/shots/26854303-JSDT-Apps-Mobile-Learning-Platform-for-IEB-Students",
+            "desc": "A mobile learning platform helping IEB students prepare for exams.",
+            "badges": [
+                "Mobile App",
+                "Live"
+            ],
+            "image": "assets/work/jsdt-apps.webp",
+            "card": "bg-frost-50",
+            "text": "text-black",
+            "circle": "bg-frost-100",
+            "intro": "A redesign of a mobile learning platform that helps IEB students access learning resources and prepare for examinations, available on Android and iOS.",
+            "role": "UI/UX Designer",
+            "type": "Client Project / Application Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "JSDT is a mobile learning platform designed to help IEB students access learning resources and prepare for examinations. The work involved redesigning the existing application based on the client's needs and product requirements."
+                },
+                {
+                    "title": "Problem",
+                    "text": "The client wanted a more modern, clean, and user-friendly visual experience across the application. The redesign needed to refresh the interface while supporting existing learning features."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the entire application interface and created a new design system from scratch. The updated visual direction was applied across learning features, including notes, quizzes, activities, and exam collections. The scope focused on interface design rather than user-flow or wireframe development."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "The client was satisfied with the final design and felt it matched the request for a cleaner, more modern interface. The application is available on the Google Play Store and Apple App Store."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Requirements Review",
+                    "text": "Review the client's requirements and the existing application interface."
+                },
+                {
+                    "no": "02",
+                    "title": "Visual Direction",
+                    "text": "Explore a modern, clean visual direction."
+                },
+                {
+                    "no": "03",
+                    "title": "Design System",
+                    "text": "Develop a new design system."
+                },
+                {
+                    "no": "04",
+                    "title": "Interface Redesign",
+                    "text": "Redesign the interface across the application's pages and features."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/jsdt-apps/slide-01.webp",
+                    "width": 1780,
+                    "height": 1200,
+                    "x": 8.704,
+                    "y": 9.946,
+                    "w": 82.407
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/jsdt-apps/slide-02.webp",
+                    "width": 1780,
+                    "height": 1196,
+                    "x": 8.704,
+                    "y": 11.172,
+                    "w": 82.407
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/jsdt-apps/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/jsdt-apps/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/jsdt-apps/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/jsdt-apps/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "dam-monitoring-app": {
+            "title": "Dam Monitoring App",
+            "desc": "A mobile app for monitoring sensor data and device status in real time.",
+            "badges": [
+                "Mobile App",
+                "Redesign"
+            ],
+            "image": "assets/work/dam-monitoring-app.webp",
+            "card": "bg-azure-soft",
+            "text": "text-white",
+            "circle": "bg-frost-300",
+            "intro": "The mobile side of the AWGC redesign, providing remote access to water gate operation through a smartphone.",
+            "role": "UI/UX Designer",
+            "type": "Major Product Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "The AWGC mobile application provides remote access to water gate operation through a smartphone. It shares the core control purpose of the web platform while presenting essential operations in a mobile-friendly way."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Operators need access to key water gate controls and status information beyond a desktop control environment. The previous product interface needed a substantial visual refresh and a clearer way to communicate operational information."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the complete mobile interface as part of the broader AWGC redesign. The app supports remote gate operation, including 0–100% opening adjustment, Auto and Manual modes, and monitoring of gate position and motor status. Information and controls were organized for mobile use, while complex functions such as user management and detailed sensor configuration remained on the web platform."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Delivered a redesigned mobile interface aligned with the new AWGC visual system. The design is complete, but development has not yet reached end users. It uses the new AWGC [[Design System|design system]], along with [[Icons|custom icons]] and [[Visual Elements|visual elements]] such as water-gate visuals."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Mobile Review",
+                    "text": "Review the existing mobile interface and shared product requirements."
+                },
+                {
+                    "no": "02",
+                    "title": "Information Priorities",
+                    "text": "Identify the essential gate-control information for mobile use."
+                },
+                {
+                    "no": "03",
+                    "title": "Mobile Adaptation",
+                    "text": "Adapt the dashboard and controls to a simpler mobile presentation."
+                },
+                {
+                    "no": "04",
+                    "title": "Design System & Assets",
+                    "text": "Apply the AWGC design system and supporting visual assets."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/dam-monitoring-app/slide-01.webp",
+                    "width": 1812,
+                    "height": 1036,
+                    "x": 7.222,
+                    "y": 14.665,
+                    "w": 83.889
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/dam-monitoring-app/slide-02.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Icons",
+                    "image": "assets/projects/dam-monitoring-app/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/dam-monitoring-app/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/dam-monitoring-app/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/dam-monitoring-app/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/dam-monitoring-app/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "register-apps": {
+            "title": "Register Apps",
+            "dribbble": "https://dribbble.com/shots/26854204-Register-App-Mobile-Attendance-System-for-Educators",
+            "desc": "An AR learning concept for exploring geological hazards.",
+            "badges": [
+                "Mobile App",
+                "Live"
+            ],
+            "image": "assets/work/register-apps.webp",
+            "card": "bg-azure",
+            "text": "text-white",
+            "circle": "bg-azure-soft",
+            "intro": "A redesign of a mobile attendance management application for teachers and students, covering class management, attendance recording, and reports.",
+            "role": "UI/UX Designer",
+            "type": "Client Project / Application Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Register is a mobile attendance management application intended for teachers and students. The project involved redesigning the existing application according to the client's desired direction."
+                },
+                {
+                    "title": "Problem",
+                    "text": "The client wanted the application to feel more modern, clean, simple, and easy to use for its teacher and student audience."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the entire application interface and created a design system. The scope covered attendance-related experiences, including class and student management, attendance recording, location-based verification, and attendance reports. The work focused on the interface; user flows and wireframes were not part of the designer's contribution."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Delivered a refreshed interface with a clean, modern, and straightforward visual approach intended to make attendance-related tasks easier to understand and use."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Requirements Review",
+                    "text": "Review the client's requirements and the existing interface."
+                },
+                {
+                    "no": "02",
+                    "title": "Visual Direction",
+                    "text": "Define a clean and simple visual direction."
+                },
+                {
+                    "no": "03",
+                    "title": "Design System",
+                    "text": "Create the design system."
+                },
+                {
+                    "no": "04",
+                    "title": "Interface Redesign",
+                    "text": "Redesign the application's interface across its main features."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/register-apps/slide-01.webp",
+                    "width": 1778,
+                    "height": 1196,
+                    "x": 8.796,
+                    "y": 9.946,
+                    "w": 82.315
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/register-apps/slide-02.webp",
+                    "width": 1778,
+                    "height": 1196,
+                    "x": 8.796,
+                    "y": 9.946,
+                    "w": 82.315
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/register-apps/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/register-apps/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/register-apps/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/register-apps/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "deformation-dashboard": {
+            "title": "Deformation Dashboard",
+            "desc": "A dashboard for clear, real-time IoT sensor monitoring.",
+            "badges": [
+                "Website",
+                "Redesign",
+                "IoT"
+            ],
+            "image": "assets/work/deformation-dashboard.webp",
+            "card": "bg-azure-soft",
+            "text": "text-white",
+            "circle": "bg-frost-300",
+            "intro": "A redesign of ADR Web, the interface for an Automatic Deformation Recorder system used to observe structural displacement.",
+            "role": "UI/UX Designer",
+            "type": "Existing Product Redesign",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "ADR (Automatic Deformation Recorder) is a deformation monitoring system used to observe structural displacement. In the dam-monitoring configuration discussed for this project, a Robotic Total Station (RTS) performs automated measurements of prism points."
+                },
+                {
+                    "title": "Problem",
+                    "text": "The existing web interface looked outdated and visually unappealing. The monitoring platform needed a more modern presentation for complex measurement information and clearer access to its operational functions."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Redesigned the existing web interface based on user direction and internal guidance. The interface includes monitoring data for prism points, displacement measurements and records, graphs, and a 3D visualization of displacement points. It also includes a control page for operating the ADR system and initiating prism measurements through the RTS. Supporting work included a new design system, custom icons, a login illustration, and an RTS illustration."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "Completed the ADR Web interface redesign, providing a more modern visual presentation for deformation monitoring data and prism measurement operations. The work includes a new [[Design System|design system]], [[Custom Icons|custom icons]], and [[Visual Elements|visual elements]] such as the login and RTS illustrations."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Interface Review",
+                    "text": "Review the existing interface and the direction provided by users."
+                },
+                {
+                    "no": "02",
+                    "title": "Visual Exploration",
+                    "text": "Explore a more engaging visual approach for monitoring information."
+                },
+                {
+                    "no": "03",
+                    "title": "Page Redesign",
+                    "text": "Redesign monitoring, visualization, and RTS control pages."
+                },
+                {
+                    "no": "04",
+                    "title": "Design System & Assets",
+                    "text": "Develop the design system and supporting visual assets."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/deformation-dashboard/slide-01.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/deformation-dashboard/slide-02.webp",
+                    "width": 1748,
+                    "height": 1056,
+                    "x": 8.704,
+                    "y": 17.575,
+                    "w": 80.926
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/deformation-dashboard/slide-03.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Custom Icons",
+                    "image": "assets/projects/deformation-dashboard/slide-04.webp",
+                    "width": 1812,
+                    "height": 1214,
+                    "x": 7.222,
+                    "y": 9.946,
+                    "w": 83.889
+                },
+                {
+                    "label": "Visual Elements",
+                    "image": "assets/projects/deformation-dashboard/slide-05.webp",
+                    "width": 1680,
+                    "height": 1072,
+                    "x": 11.111,
+                    "y": 16.076,
+                    "w": 77.778
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/deformation-dashboard/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Typography",
+                    "image": "assets/projects/deformation-dashboard/design-2.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/deformation-dashboard/design-3.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                }
+            ]
+        },
+        "trainova": {
+            "title": "Trainova",
+            "dribbble": "https://dribbble.com/shots/27944517--Trainova-Fitness-Trainer-Management-App",
+            "desc": "A smart fitness coaching app for personal trainers.",
+            "badges": [
+                "Mobile App",
+                "Case Study"
+            ],
+            "image": "assets/work/trainova.webp",
+            "card": "bg-white",
+            "text": "text-black",
+            "circle": "bg-frost-100",
+            "intro": "A fitness management app designed to help personal trainers manage clients, create workout plans, track progress, and organize training schedules.",
+            "role": "UI/UX Designer",
+            "type": "Fitness Management App",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Personal trainers often manage client information, workout routines, and training schedules across different tools. This can make it difficult to keep track of each client's progress and training activities."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Managing multiple clients requires consistent planning, progress monitoring, and communication. Without a centralized system, trainers may struggle to organize their coaching activities efficiently."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Designed a centralized mobile experience that simplifies client management, workout planning, progress tracking, and training schedules."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "A trainer-focused mobile app that brings essential coaching activities into one platform, with WhatsApp reminders to support timely client communication."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Product Discovery",
+                    "text": "Identified the needs of personal trainers in managing multiple clients and training activities."
+                },
+                {
+                    "no": "02",
+                    "title": "User Flow",
+                    "text": "Mapped the key journeys for managing clients, creating workout programs, and scheduling sessions."
+                },
+                {
+                    "no": "03",
+                    "title": "UI Design",
+                    "text": "Developed a clean and intuitive interface with structured information, progress indicators, and reusable components."
+                },
+                {
+                    "no": "04",
+                    "title": "Iteration",
+                    "text": "Refined layouts, navigation, and visual elements to improve usability and consistency."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/trainova/slide-01.webp",
+                    "width": 1637,
+                    "height": 1080,
+                    "x": 12.083,
+                    "y": 14.85,
+                    "w": 75.787
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/trainova/slide-02.webp",
+                    "width": 1637,
+                    "height": 1080,
+                    "x": 12.083,
+                    "y": 14.85,
+                    "w": 75.787
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/trainova/slide-03.webp",
+                    "width": 1680,
+                    "height": 1072,
+                    "x": 11.111,
+                    "y": 16.076,
+                    "w": 77.778
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/trainova/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/trainova/design-2.webp",
+                    "width": 1420,
+                    "height": 680,
+                    "grow": 710
+                }
+            ]
+        },
+        "pickmate": {
+            "title": "Pickmate",
+            "desc": "A smart warehouse picking app for efficient order fulfillment.",
+            "badges": [
+                "Mobile App",
+                "Case Study"
+            ],
+            "image": "assets/work/pickmate.webp",
+            "card": "bg-frost-50",
+            "text": "text-black",
+            "circle": "bg-frost-300",
+            "intro": "A mobile warehouse picking application designed to help warehouse operators manage order fulfillment more efficiently through guided picking instructions, barcode scanning, quantity verification, and issue reporting.",
+            "role": "UI/UX Designer",
+            "type": "Warehouse Management / Operations App",
+            "about": [
+                {
+                    "title": "Background",
+                    "text": "Warehouse picking involves locating products, verifying quantities, and preparing orders for fulfillment. Managing these activities manually can lead to picking errors, delays, and difficulties tracking order progress."
+                },
+                {
+                    "title": "Problem",
+                    "text": "Warehouse operators need a structured way to identify product locations, verify picked items, and handle stock discrepancies while maintaining accurate order information."
+                },
+                {
+                    "title": "Approach",
+                    "text": "Designed a mobile picking experience with guided rack locations, barcode scanning, quantity verification, and issue reporting to support a more organized and traceable workflow."
+                },
+                {
+                    "title": "Outcome",
+                    "text": "A mobile warehouse picking solution that streamlines the picking process, improves item verification, and supports smoother handover from picking to packing."
+                }
+            ],
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Workflow Analysis",
+                    "text": "Reviewed the warehouse picking process and identified key operational steps and user needs."
+                },
+                {
+                    "no": "02",
+                    "title": "User Flow",
+                    "text": "Mapped the end-to-end picking journey, including barcode validation, stock issues, and handover."
+                },
+                {
+                    "no": "03",
+                    "title": "UI Design",
+                    "text": "Designed mobile interfaces for batch management, product picking, barcode scanning, and quantity verification."
+                },
+                {
+                    "no": "04",
+                    "title": "Prototyping & Iteration",
+                    "text": "Refined screen interactions and connected key workflows into an interactive prototype."
+                }
+            ],
+            "slides": [
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/pickmate/slide-01.webp",
+                    "width": 1637,
+                    "height": 1080,
+                    "x": 12.083,
+                    "y": 14.85,
+                    "w": 75.787
+                },
+                {
+                    "label": "Screens",
+                    "image": "assets/projects/pickmate/slide-02.webp",
+                    "width": 1637,
+                    "height": 1080,
+                    "x": 12.083,
+                    "y": 14.85,
+                    "w": 75.787
+                },
+                {
+                    "label": "Design System",
+                    "image": "assets/projects/pickmate/slide-03.webp",
+                    "width": 1680,
+                    "height": 1072,
+                    "x": 11.111,
+                    "y": 16.076,
+                    "w": 77.778
+                }
+            ],
+            "designCards": [
+                {
+                    "label": "Colors",
+                    "image": "assets/projects/pickmate/design-1.webp",
+                    "width": 680,
+                    "height": 680,
+                    "grow": 340
+                },
+                {
+                    "label": "Components",
+                    "image": "assets/projects/pickmate/design-2.webp",
+                    "width": 1420,
+                    "height": 680,
+                    "grow": 710
+                }
+            ]
+        }
+    },
+    "showcase": {
+        "notery": {
+            "title": "Notery",
+            "url": "https://play.google.com/store/apps/details?id=com.notery.app",
+            "store": "Google Play Store Preview",
+            "slides": 7,
+            "width": 338,
+            "card": "bg-white"
+        },
+        "telemetry-app": {
+            "title": "Telemetry App",
+            "url": "https://play.google.com/store/apps/details?id=com.beacon.ministesy",
+            "store": "App Store Screenshots",
+            "slides": 6,
+            "width": 278,
+            "card": "bg-frost-200"
+        },
+        "logger-configurator": {
+            "title": "Logger Configurator App",
+            "store": "Google Play Store Preview",
+            "slides": 5,
+            "width": 338,
+            "card": "bg-frost-50"
+        },
+        "weather-app": {
+            "title": "Weather App",
+            "store": "Google Play Store Preview",
+            "slides": 6,
+            "width": 338,
+            "card": "bg-frost-200"
+        },
+        "employee-attendance": {
+            "title": "Employee Attendance",
+            "url": "https://apps.apple.com/id/app/hris-beacon/id6779173262",
+            "store": "Google Play Store Preview",
+            "slides": 6,
+            "width": 338,
+            "card": "bg-white"
+        },
+        "hidrology-app": {
+            "title": "Hidrology App",
+            "store": "Google Play Store Preview",
+            "slides": 5,
+            "width": 338,
+            "card": "bg-white"
+        }
+    }
+}
